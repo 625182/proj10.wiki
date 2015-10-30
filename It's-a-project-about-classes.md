@@ -1,1 +1,1 @@
-# Welcome to the proj10 wiki!
+Welcome to the proj10 wiki!
